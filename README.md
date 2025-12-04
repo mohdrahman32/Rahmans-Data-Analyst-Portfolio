@@ -116,7 +116,7 @@ Enable Pages:
 `Settings → Pages → Deploy from Branch → main / root`
 
 Live URL:
-[https://mohdrahman32.github.io/Rahman-s-Data-Analyst-Portfolio/](https://mohdrahman32.github.io/Rahman-s-Data-Analyst-Portfolio/)
+[https://mohdrahman32.github.io/Rahmans-Data-Analyst-Portfolio/](https://mohdrahman32.github.io/Rahmans-Data-Analyst-Portfolio/)
 
 ---
 
