@@ -1,6 +1,6 @@
 # 🌐 Rahman's Data Analyst Portfolio
 
-![Banner](Assets/screenshots/Banner.png)
+![Banner](assets/screenshots/Banner.png)
 
 A modern, interactive and visually appealing **Data Analyst Portfolio** showcasing projects, skills, education, certifications and analytics expertise. Built with **HTML, CSS, JavaScript** and enhanced with animations for a polished professional presence.
 
@@ -49,16 +49,16 @@ A modern, interactive and visually appealing **Data Analyst Portfolio** showcasi
 ## 🖼️ Screenshots / Preview
 
 ### 🏠 Home Section  
-![Home](Assets/screenshots/home-section.png)
+![Home](assets/screenshots/home-section.png)
 
 ### 👤 About Section  
-![About](Assets/screenshots/about-section.png)
+![About](assets/screenshots/about-section.png)
 
 ### 🛠 Skills Section  
-![Skills](Assets/screenshots/skills-section.png)
+![Skills](assets/screenshots/skills-section.png)
 
 ### 📂 Projects Section  
-![Projects](Assets/screenshots/projects-section.png)
+![Projects](assets/screenshots/projects-section.png)
 
 (Ensure all images exist inside **assets/screenshots/**)
 
