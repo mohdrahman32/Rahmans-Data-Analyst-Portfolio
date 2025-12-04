@@ -1,0 +1,297 @@
+{
+  "profile": {
+    "name": "Mohammed Abdul Rahman",
+    "titles": [
+      "Data Science Student",
+      "Data Analyst",
+      "Data Visualizer"
+    ],
+    "intro": "Motivated Data Science and Analytics student with strong skills in programming, web development, and database management.",
+    "email": "rahmanmohammed620@gmail.com",
+    "phone": "+91 63033 51711",
+    "location": "Hyderabad, India",
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/mohd-rahman-605779228?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+      "github": "https://github.com/mohdrahman32"
+    },
+    "resumePath": "assets/docs/Mohammed_Abdul_Rahman_Resume.pdf"
+  },
+  "about": {
+    "summary": "Quick learner with an analytical mindset and a creative approach to solving problems. Eager to contribute to impactful, data-driven solutions in dynamic team environments.",
+    "languages": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ]
+  },
+  "skills": [
+    {
+      "category": "Databases",
+      "items": [
+        {
+          "name": "MySQL",
+          "image": "assets/images/skills/mysql.png"
+        }
+      ]
+    },
+    {
+      "category": "Data Analysis & Visualization",
+      "items": [
+        {
+          "name": "Excel",
+          "image": "assets/images/skills/excel.png"
+        },
+        {
+          "name": "Tableau",
+          "image": "assets/images/skills/tableau.png"
+        },
+        {
+          "name": "Power BI",
+          "image": "assets/images/skills/power-bi.png"
+        },
+        {
+          "name": "DAX",
+          "image": "assets/images/skills/dax.png"
+        }
+      ]
+    },
+    {
+      "category": "Python (Data Analytics)",
+      "items": [
+        {
+          "name": "Pandas",
+          "image": "assets/images/skills/pandas.png"
+        },
+        {
+          "name": "NumPy",
+          "image": "assets/images/skills/numpy.png"
+        },
+        {
+          "name": "Matplotlib",
+          "image": "assets/images/skills/matplotlib.png"
+        },
+        {
+          "name": "Seaborn",
+          "image": "assets/images/skills/seaborn.png"
+        },
+        {
+          "name": "SciPy",
+          "image": "assets/images/skills/scipy.png"
+        }
+      ]
+    },
+    {
+      "category": "Data Analytics Concepts",
+      "items": [
+        {
+          "name": "EDA",
+          "image": "assets/images/skills/eda.png"
+        },
+        {
+          "name": "Statistical Analysis",
+          "image": "assets/images/skills/statistical-analysis.png"
+        },
+        {
+          "name": "Hypothesis Testing",
+          "image": "assets/images/skills/hypothesis-testing.png"
+        }
+      ]
+    },
+    {
+      "category": "Machine Learning Concepts",
+      "items": [
+        {
+          "name": "Supervised Learning",
+          "image": "assets/images/skills/supervised-learning.png"
+        },
+        {
+          "name": "Unsupervised Learning",
+          "image": "assets/images/skills/unsupervised-learning.png"
+        },
+        {
+          "name": "CNN",
+          "image": "assets/images/skills/cnn.png"
+        },
+        {
+          "name": "Model Evaluation",
+          "image": "assets/images/skills/model-evaluation.png"
+        },
+        {
+          "name": "Data Preprocessing",
+          "image": "assets/images/skills/data-preprocessing.png"
+        }
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        {
+          "name": "Problem Solving",
+          "image": "assets/images/skills/problem-solving.png"
+        },
+        {
+          "name": "Teamwork",
+          "image": "assets/images/skills/teamwork.png"
+        },
+        {
+          "name": "Communication",
+          "image": "assets/images/skills/communication.png"
+        },
+        {
+          "name": "Adaptability",
+          "image": "assets/images/skills/adaptability.png"
+        },
+        {
+          "name": "Fast Learner",
+          "image": "assets/images/skills/fast-learner.png"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Road Sign Classification using CNN",
+      "date": "October 2025",
+      "description": "Developed and deployed a CNN using TensorFlow/Keras to classify 30 road sign categories. Deployed via Streamlit for real-time predictions.",
+      "tools": [
+        "TensorFlow",
+        "Keras",
+        "Streamlit",
+        "Python",
+        "Pandas",
+        "Seaborn"
+      ],
+      "image": "assets/images/project-7.png",
+      "github": "https://github.com/mohdrahman32/Road-Sign-Classification-using-CNN.git",
+      "demo": "#"
+    },
+    {
+      "title": "Housing Case Study",
+      "date": "September 2025",
+      "description": "Performed in-depth EDA on a housing dataset using Python. Executed data cleaning, feature engineering, and applied statistical tests (T-test, Chi-Square) to find key price determinants.",
+      "tools": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "SciPy"
+      ],
+      "image": "assets/images/project-6.png",
+      "github": "https://github.com/mohdrahman32/Housing-Case-Study---Python.git",
+      "demo": "#"
+    },
+    {
+      "title": "Global Socio-Economic & Demographic Analysis",
+      "date": "August 2025",
+      "description": "Developed an advanced Power BI dashboard to analyze global trends in population, GDP, literacy, and health. Conducted extensive data cleaning using SQL and Excel.",
+      "tools": [
+        "Power BI",
+        "SQL",
+        "Excel",
+        "DAX"
+      ],
+      "image": "assets/images/project-5.png",
+      "github": "https://github.com/mohdrahman32/Global-Socio-Economic-Demographic-Analysis-using-Power-BI.git",
+      "demo": "#"
+    },
+    {
+      "title": "IMDB Dataset Analysis",
+      "date": "May 2025",
+      "description": "Used Advanced SQL to analyze the IMDB dataset, uncovering trends in movies, ratings, and genres. Optimized a relational database to deliver insights.",
+      "tools": [
+        "MySQL"
+      ],
+      "image": "assets/images/project-1.png",
+      "github": "https://github.com/mohdrahman32/Advanced-SQL-Reinforcement-IMDB-Dataset-Project.git",
+      "demo": "#"
+    },
+    {
+      "title": "BMW Cars Sales Analysis",
+      "date": "June 2025",
+      "description": "Visualized BMW car sales data using Tableau, creating dashboards to track KPIs, regional performance, model popularity, and revenue trends.",
+      "tools": [
+        "Tableau"
+      ],
+      "image": "assets/images/project-2.png",
+      "github": "https://github.com/mohdrahman32/BMW-Car-Sales-Analysis-Using-Tableau.git",
+      "demo": "#"
+    },
+    {
+      "title": "COVID-19 Global Analysis",
+      "date": "July 2025",
+      "description": "Built an advanced Power BI dashboard to analyze COVID-19 data, applying DAX measures and interactive visualizations to track global cases, deaths, and recovery rates.",
+      "tools": [
+        "Power BI",
+        "DAX"
+      ],
+      "image": "assets/images/project-3.png",
+      "github": "https://github.com/mohdrahman32/COVID-19-Analysis-Power-BI.git",
+      "demo": "#"
+    },
+    {
+      "title": "Salary Survey Analysis",
+      "date": "July 2025",
+      "description": "Analyzed global salary data using Excel and SQL to uncover trends across industries and roles. Built interactive dashboards with pivot tables.",
+      "tools": [
+        "Excel",
+        "MySQL (SQL Workbench)"
+      ],
+      "image": "assets/images/project-4.png",
+      "github": "https://github.com/mohdrahman32/Salary-Survey-Analysis-Excel_SQL.git",
+      "demo": "#"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech Data Science",
+      "institution": "Sreyas Institute of Engineering and Technology",
+      "year": "2020 - 2024",
+      "gpa": "CGPA: 7.49"
+    },
+    {
+      "degree": "Intermediate (MPC)",
+      "institution": "Sri Gayatri Jr.College",
+      "year": "2018 - 2020",
+      "gpa": "GPA: 8.78"
+    },
+    {
+      "degree": "SSC (10th Grade)",
+      "institution": "St. Josephs Grammar High School",
+      "year": "2018",
+      "gpa": "GPA: 9.2"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Data Analytics with Python",
+      "issuer": "IBM",
+      "image": "assets/images/cert-ibm.jpg"
+    },
+    {
+      "title": "Advanced MySQL Topics",
+      "issuer": "Meta",
+      "image": "assets/images/cert-meta.jpg"
+    },
+    {
+      "title": "Data Analytics and Data Science",
+      "issuer": "KGiSL MicroCollege",
+      "image": "assets/images/cert-kgisl.png"
+    },
+    {
+      "title": "Python Programming for Beginners",
+      "issuer": "Infosys Springboard",
+      "image": "assets/images/cert-infosys-python.jpg"
+    },
+    {
+      "title": "CSS, Bootstrap, JavaScript, Web Development",
+      "issuer": "Udemy",
+      "image": "assets/images/cert-udemy.jpg"
+    },
+    {
+      "title": "C++ Programming Essentials Bootcamp (5 Days)",
+      "issuer": "Lets Upgrade",
+      "image": "assets/images/cert-lets-upgrade.jpg"
+    }
+  ]
+}

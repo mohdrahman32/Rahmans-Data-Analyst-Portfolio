@@ -1,0 +1,51 @@
+{
+  "project_name": "Mohammed Abdul Rahman - Data Science Portfolio",
+  "version": "1.0.0",
+  "description": "A personal portfolio website dynamically generated from resume content.",
+  "repository": "https://github.com/your-username/your-repo-name",
+  "author": "Mohammed Abdul Rahman",
+  "files": [
+    {
+      "name": "index.html",
+      "type": "file",
+      "description": "Main HTML5 entry point. Contains the semantic structure for all sections (header, hero, about, skills, projects, education, certifications, contact, footer)."
+    },
+    {
+      "name": "data.json",
+      "type": "file",
+      "description": "Central JSON database for all dynamic website content, including profile details, skills, project descriptions, education, and certifications, extracted from the resume."
+    },
+    {
+      "name": "styles/style.css",
+      "type": "file",
+      "description": "Primary stylesheet. Includes CSS variables for themes (light/dark), all section styling, responsive media queries, and animation keyframes."
+    },
+    {
+      "name": "scripts/script.js",
+      "type": "file",
+      "description": "Main JavaScript file. Handles fetching 'data.json', dynamic content injection, theme toggling, sticky navigation, mobile menu, and initialization of all third-party libraries (AOS, Typed.js, Swiper.js, Vanilla-Tilt.js)."
+    },
+    {
+      "name": "assets",
+      "type": "directory",
+      "description": "Contains all static assets."
+    },
+    {
+      "name": "assets/images",
+      "type": "directory",
+      "description": "Contains all images (profile photos, project screenshots, certification icons). All paths are placeholders."
+    },
+    {
+      "name": "assets/docs",
+      "type": "directory",
+      "description": "Contains downloadable files, such as the user's resume in PDF format."
+    }
+  ],
+  "dependencies": {
+    "AOS.js": "https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css, https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js",
+    "Typed.js": "https://cdn.jsdelivr.net/npm/typed.js@2.0.12",
+    "Swiper.js": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css, https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+    "Vanilla-Tilt.js": "https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js",
+    "Boxicons": "https://cdn.jsdelivr.net/npm/boxicons@2.1.2/css/boxicons.min.css"
+  }
+}
